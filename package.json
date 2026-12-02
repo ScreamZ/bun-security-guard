@@ -1,0 +1,27 @@
+{
+  "name": "bun-security-guard",
+  "version": "0.1.0",
+  "description": "Fast, cached Bun Security Scanner powered by NodeSecure vulnerability intelligence and SQLite",
+  "type": "module",
+  "main": "src/scanner.ts",
+  "exports": {
+    ".": "./src/scanner.ts"
+  },
+  "scripts": {
+    "typecheck": "bunx tsc --noEmit",
+    "test": "bun test"
+  },
+  "keywords": [
+    "bun",
+    "security",
+    "scanner",
+    "nodesecure",
+    "supply-chain",
+    "cve"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
